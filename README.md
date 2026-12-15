@@ -1,5 +1,7 @@
 # White Dragon Live2D Studio (白龙娘 Live2D Studio)
 
+> 📖 **新手 / AI 协作用户请先看**：[用户操作手册（零基础保姆级指南）](./用户操作手册.md) · [12 组分层拆图提示词清单](./12组分层拆图提示词清单.md)
+
 A zero-SDK WebGL2 Live2D character & interactive Studio built with React, TypeScript, Vite, Bézier FFD & Stencil masking, Physics3 coupled pendulums, and local privacy-first MediaPipe ARKit 52 face tracking.
 
 ## Features
