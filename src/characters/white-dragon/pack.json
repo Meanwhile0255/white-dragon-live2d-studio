@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "white-dragon",
+  "creator": { "name": "Local Studio Creator" },
+  "order": 0,
+  "accent": "#9B7CE8",
+  "assetBase": "./characters/white-dragon",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": ["avatar.png", "parts/face_base.png"],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.11,
+      "offsetY": 5.5
+    }
+  },
+  "license": "All Rights Reserved",
+  "i18n": {
+    "zh-CN": {
+      "name": "白龙娘",
+      "studioTitle": "白龙娘 Live2D Studio",
+      "tagline": "国风 Q 版白龙娘 · 50 层精拆 · 龙翼与三段龙尾物理",
+      "featureHint": "双白龙翼轻扇呼吸、淡金菱鳞三段 S 波龙尾、白龙双角弹性、腰间双流苏与本地隐私点云面捕",
+      "keywords": "白龙娘 小龙娘 dragon live2d studio 龙翼 龙尾 龙角 国风"
+    },
+    "zh-TW": {
+      "name": "白龍娘",
+      "studioTitle": "白龍娘 Live2D Studio",
+      "tagline": "國風 Q 版白龍娘 · 50 層精拆 · 龍翼與三段龍尾物理",
+      "featureHint": "雙白龍翼輕扇呼吸、淡金菱鱗三段 S 波龍尾、白龍雙角彈性、腰間雙流蘇與本地隱私點雲面捕",
+      "keywords": "白龍娘 小龍娘 dragon live2d studio 龍翼 龍尾 龍角 國風"
+    },
+    "en": {
+      "name": "White Dragon Girl",
+      "studioTitle": "White Dragon Live2D Studio",
+      "tagline": "Chibi White Dragon · 50 Parts · Dragon Wings & 3-Stage Tail",
+      "featureHint": "Organic flapping dragon wings, 3-stage S-wave scaly tail, spring horns, waist tassels & local privacy point-cloud face tracking",
+      "keywords": "white dragon chibi live2d studio wings tail horns anime"
+    },
+    "ja": {
+      "name": "白龍ちゃん",
+      "studioTitle": "白龍ちゃん Live2D Studio",
+      "tagline": "中華風ちび白龍 · 50パーツ · 龍の翼＆3段尻尾物理",
+      "featureHint": "龍の翼の羽ばたき、3段S字尻尾、角の揺れ、腰タッセルとローカルプライバシー顔トラッキング",
+      "keywords": "白龍 ドラゴン live2d studio 翼 尻尾 角"
+    },
+    "ko": {
+      "name": "백룡냥",
+      "studioTitle": "백룡냥 Live2D Studio",
+      "tagline": "동양풍 SD 백룡 · 50파츠 · 용 날개 & 3단 꼬리 물리",
+      "featureHint": "부드러운 용 날개 날갯짓, 3단 S웨이브 비늘 꼬리, 탄성 뿔, 허리 태슬 및 로컬 프라이버시 페이스트래킹",
+      "keywords": "백룡 드래곤 live2d studio 날개 꼬리 뿔"
+    }
+  }
+}

@@ -1,0 +1,1141 @@
+{
+  "schema": 2,
+  "modelName": "white-dragon-live2d-studio",
+  "version": "1.0.0-49parts",
+  "headPivot": [
+    424,
+    548
+  ],
+  "neckPivot": [
+    424,
+    566
+  ],
+  "eyeLCenter": [
+    501.78,
+    445.32
+  ],
+  "eyeRCenter": [
+    342,
+    469.23
+  ],
+  "mouthCenter": [
+    423.63,
+    511.31
+  ],
+  "bust": false,
+  "canvasWidth": 864,
+  "canvasHeight": 1152,
+  "parts": [
+    {
+      "id": "whale_tail",
+      "name": "White Dragon Tail",
+      "nameZh": "淡金菱鳞白龙尾",
+      "group": "accessory",
+      "zIndex": 0,
+      "pivot": [
+        535,
+        815
+      ],
+      "meshCols": 16,
+      "meshRows": 14,
+      "src": "./characters/white-dragon/parts/whale_tail.png",
+      "bounds": {
+        "x": 513,
+        "y": 710,
+        "w": 327,
+        "h": 317
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "back_hair",
+      "name": "Back Hair",
+      "nameZh": "波浪长背发",
+      "group": "hair",
+      "zIndex": 1,
+      "pivot": [
+        420,
+        260
+      ],
+      "meshCols": 16,
+      "meshRows": 14,
+      "src": "./characters/white-dragon/parts/back_hair.png",
+      "bounds": {
+        "x": 93,
+        "y": 154,
+        "w": 658,
+        "h": 768
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "wing_R",
+      "name": "Right Dragon Wing",
+      "nameZh": "右白龙翼与流苏",
+      "group": "accessory",
+      "zIndex": 2,
+      "pivot": [
+        315,
+        625
+      ],
+      "meshCols": 12,
+      "meshRows": 10,
+      "src": "./characters/white-dragon/parts/wing_R.png",
+      "bounds": {
+        "x": 31,
+        "y": 525,
+        "w": 302,
+        "h": 244
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "wing_L",
+      "name": "Left Dragon Wing",
+      "nameZh": "左白龙翼与流苏",
+      "group": "accessory",
+      "zIndex": 3,
+      "pivot": [
+        538,
+        625
+      ],
+      "meshCols": 12,
+      "meshRows": 10,
+      "src": "./characters/white-dragon/parts/wing_L.png",
+      "bounds": {
+        "x": 522,
+        "y": 531,
+        "w": 301,
+        "h": 267
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "arm_R",
+      "name": "Right Arm & Bell Sleeve",
+      "nameZh": "右广袖与小手",
+      "group": "body",
+      "zIndex": 4,
+      "pivot": [
+        365,
+        588
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/white-dragon/parts/arm_R.png",
+      "bounds": {
+        "x": 162,
+        "y": 572,
+        "w": 226,
+        "h": 329
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "arm_L",
+      "name": "Left Arm & Bell Sleeve",
+      "nameZh": "左广袖与小手",
+      "group": "body",
+      "zIndex": 5,
+      "pivot": [
+        488,
+        588
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/white-dragon/parts/arm_L.png",
+      "bounds": {
+        "x": 471,
+        "y": 571,
+        "w": 215,
+        "h": 329
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "body_inner",
+      "name": "Inner Body, Neck & Shoes",
+      "nameZh": "躯干、延伸颈与双鞋",
+      "group": "body",
+      "zIndex": 6,
+      "pivot": [
+        425,
+        740
+      ],
+      "meshCols": 16,
+      "meshRows": 36,
+      "src": "./characters/white-dragon/parts/body_inner.png",
+      "bounds": {
+        "x": 312,
+        "y": 500,
+        "w": 229,
+        "h": 574
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "neck_shadow",
+      "name": "Neck Shadow",
+      "nameZh": "颈部动态阴影",
+      "group": "body",
+      "zIndex": 7,
+      "pivot": [
+        424,
+        554
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/white-dragon/parts/neck_shadow.png",
+      "bounds": {
+        "x": 389,
+        "y": 535,
+        "w": 71,
+        "h": 43
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "body_inner"
+    },
+    {
+      "id": "skirt_pleated",
+      "name": "Layered Ruffled Skirt",
+      "nameZh": "多层白金荷叶裙摆",
+      "group": "body",
+      "zIndex": 8,
+      "pivot": [
+        423,
+        695
+      ],
+      "meshCols": 16,
+      "meshRows": 14,
+      "src": "./characters/white-dragon/parts/skirt_pleated.png",
+      "bounds": {
+        "x": 79,
+        "y": 669,
+        "w": 676,
+        "h": 399
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "jacket_torso",
+      "name": "Mandarin Collar Bodice",
+      "nameZh": "立领金绣上衣",
+      "group": "body",
+      "zIndex": 9,
+      "pivot": [
+        425,
+        635
+      ],
+      "meshCols": 14,
+      "meshRows": 12,
+      "src": "./characters/white-dragon/parts/jacket_torso.png",
+      "bounds": {
+        "x": 312,
+        "y": 550,
+        "w": 229,
+        "h": 203
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "strap_R",
+      "name": "Right Waist Knot & Tassel",
+      "nameZh": "右腰同心结与流苏",
+      "group": "accessory",
+      "zIndex": 10,
+      "pivot": [
+        366,
+        718
+      ],
+      "meshCols": 6,
+      "meshRows": 12,
+      "src": "./characters/white-dragon/parts/strap_R.png",
+      "bounds": {
+        "x": 334,
+        "y": 690,
+        "w": 61,
+        "h": 202
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "strap_L",
+      "name": "Left Waist Knot & Tassel",
+      "nameZh": "左腰同心结与长流苏",
+      "group": "accessory",
+      "zIndex": 11,
+      "pivot": [
+        486,
+        718
+      ],
+      "meshCols": 6,
+      "meshRows": 12,
+      "src": "./characters/white-dragon/parts/strap_L.png",
+      "bounds": {
+        "x": 455,
+        "y": 690,
+        "w": 64,
+        "h": 300
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "head_fin_R",
+      "name": "Right White Dragon Horn",
+      "nameZh": "右白龙角",
+      "group": "accessory",
+      "zIndex": 12,
+      "pivot": [
+        262,
+        278
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/white-dragon/parts/head_fin_R.png",
+      "bounds": {
+        "x": 172,
+        "y": 75,
+        "w": 128,
+        "h": 225
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "head_fin_L",
+      "name": "Left White Dragon Horn",
+      "nameZh": "左白龙角",
+      "group": "accessory",
+      "zIndex": 13,
+      "pivot": [
+        556,
+        278
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/white-dragon/parts/head_fin_L.png",
+      "bounds": {
+        "x": 520,
+        "y": 74,
+        "w": 125,
+        "h": 228
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "face_base",
+      "name": "Clean Face Base",
+      "nameZh": "纯脸模底",
+      "group": "head",
+      "zIndex": 14,
+      "pivot": [
+        424,
+        548
+      ],
+      "meshCols": 14,
+      "meshRows": 14,
+      "src": "./characters/white-dragon/parts/face_base.png",
+      "bounds": {
+        "x": 257,
+        "y": 232,
+        "w": 315,
+        "h": 326
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "blush",
+      "name": "Cheek Blush",
+      "nameZh": "柔粉腮红",
+      "group": "face",
+      "zIndex": 15,
+      "pivot": [
+        424,
+        548
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/white-dragon/parts/blush.png",
+      "bounds": {
+        "x": 308,
+        "y": 463,
+        "w": 228,
+        "h": 48
+      },
+      "visible": true,
+      "opacity": 0.75
+    },
+    {
+      "id": "nose",
+      "name": "Chibi Nose Anchor",
+      "nameZh": "鼻尖微光",
+      "group": "face",
+      "zIndex": 16,
+      "pivot": [
+        421.89,
+        481.27
+      ],
+      "meshCols": 2,
+      "meshRows": 2,
+      "src": "./characters/white-dragon/parts/nose.png",
+      "bounds": {
+        "x": 419,
+        "y": 478,
+        "w": 7,
+        "h": 7
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_sclera",
+      "name": "Right Sclera (Mask)",
+      "nameZh": "右眼白蒙版",
+      "group": "face",
+      "zIndex": 17,
+      "pivot": [
+        342,
+        469.23
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/white-dragon/parts/eye_R_sclera.png",
+      "bounds": {
+        "x": 298,
+        "y": 447,
+        "w": 80,
+        "h": 53
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_sclera",
+      "name": "Left Sclera (Mask)",
+      "nameZh": "左眼白蒙版",
+      "group": "face",
+      "zIndex": 18,
+      "pivot": [
+        501.78,
+        445.32
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/white-dragon/parts/eye_L_sclera.png",
+      "bounds": {
+        "x": 459,
+        "y": 425,
+        "w": 86,
+        "h": 51
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_iris",
+      "name": "Right Amethyst Iris",
+      "nameZh": "右紫晶虹膜",
+      "group": "face",
+      "zIndex": 19,
+      "pivot": [
+        342,
+        469.23
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/white-dragon/parts/eye_R_iris.png",
+      "bounds": {
+        "x": 306,
+        "y": 449,
+        "w": 71,
+        "h": 51
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_L_iris",
+      "name": "Left Amethyst Iris",
+      "nameZh": "左紫晶虹膜",
+      "group": "face",
+      "zIndex": 20,
+      "pivot": [
+        501.78,
+        445.32
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/white-dragon/parts/eye_L_iris.png",
+      "bounds": {
+        "x": 459,
+        "y": 426,
+        "w": 86,
+        "h": 50
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_R_highlight_sub",
+      "name": "Right Sub Highlight",
+      "nameZh": "右眼副高光",
+      "group": "face",
+      "zIndex": 21,
+      "pivot": [
+        342,
+        469.23
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/white-dragon/parts/eye_R_highlight_sub.png",
+      "bounds": {
+        "x": 308,
+        "y": 458,
+        "w": 69,
+        "h": 41
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_L_highlight_sub",
+      "name": "Left Sub Highlight",
+      "nameZh": "左眼副高光",
+      "group": "face",
+      "zIndex": 22,
+      "pivot": [
+        501.78,
+        445.32
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/white-dragon/parts/eye_L_highlight_sub.png",
+      "bounds": {
+        "x": 462,
+        "y": 441,
+        "w": 80,
+        "h": 33
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_R_highlight_main",
+      "name": "Right Main Highlight",
+      "nameZh": "右眼主高光",
+      "group": "face",
+      "zIndex": 23,
+      "pivot": [
+        342,
+        469.23
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/white-dragon/parts/eye_R_highlight_main.png",
+      "bounds": {
+        "x": 344,
+        "y": 450,
+        "w": 14,
+        "h": 14
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_L_highlight_main",
+      "name": "Left Main Highlight",
+      "nameZh": "左眼主高光",
+      "group": "face",
+      "zIndex": 24,
+      "pivot": [
+        501.78,
+        445.32
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/white-dragon/parts/eye_L_highlight_main.png",
+      "bounds": {
+        "x": 489,
+        "y": 430,
+        "w": 14,
+        "h": 14
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_R_starry",
+      "name": "Right Starry Highlight",
+      "nameZh": "右星星眼",
+      "group": "face",
+      "zIndex": 25,
+      "pivot": [
+        342,
+        469.23
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/white-dragon/parts/eye_R_starry.png",
+      "bounds": {
+        "x": 322,
+        "y": 449,
+        "w": 41,
+        "h": 41
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_L_starry",
+      "name": "Left Starry Highlight",
+      "nameZh": "左星星眼",
+      "group": "face",
+      "zIndex": 26,
+      "pivot": [
+        501.78,
+        445.32
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/white-dragon/parts/eye_L_starry.png",
+      "bounds": {
+        "x": 478,
+        "y": 422,
+        "w": 48,
+        "h": 47
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_R_lashes_lower",
+      "name": "Right Lower Lashes",
+      "nameZh": "右下睫毛",
+      "group": "face",
+      "zIndex": 27,
+      "pivot": [
+        342,
+        469.23
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/white-dragon/parts/eye_R_lashes_lower.png",
+      "bounds": {
+        "x": 298,
+        "y": 473,
+        "w": 27,
+        "h": 25
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_lashes_lower",
+      "name": "Left Lower Lashes",
+      "nameZh": "左下睫毛",
+      "group": "face",
+      "zIndex": 28,
+      "pivot": [
+        501.78,
+        445.32
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/white-dragon/parts/eye_L_lashes_lower.png",
+      "bounds": {
+        "x": 468,
+        "y": 447,
+        "w": 77,
+        "h": 28
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_lashes_upper",
+      "name": "Right Upper Lashes",
+      "nameZh": "右上睫毛",
+      "group": "face",
+      "zIndex": 29,
+      "pivot": [
+        342,
+        469.23
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/white-dragon/parts/eye_R_lashes_upper.png",
+      "bounds": {
+        "x": 271,
+        "y": 435,
+        "w": 109,
+        "h": 62
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_lashes_upper",
+      "name": "Left Upper Lashes",
+      "nameZh": "左上睫毛",
+      "group": "face",
+      "zIndex": 30,
+      "pivot": [
+        501.78,
+        445.32
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/white-dragon/parts/eye_L_lashes_upper.png",
+      "bounds": {
+        "x": 454,
+        "y": 408,
+        "w": 115,
+        "h": 63
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_crease",
+      "name": "Right Eyelid Crease",
+      "nameZh": "右双眼皮线",
+      "group": "face",
+      "zIndex": 31,
+      "pivot": [
+        342,
+        469.23
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/white-dragon/parts/eye_R_crease.png",
+      "bounds": {
+        "x": 342,
+        "y": 430,
+        "w": 25,
+        "h": 9
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_crease",
+      "name": "Left Eyelid Crease",
+      "nameZh": "左双眼皮线",
+      "group": "face",
+      "zIndex": 32,
+      "pivot": [
+        501.78,
+        445.32
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/white-dragon/parts/eye_L_crease.png",
+      "bounds": {
+        "x": 460,
+        "y": 410,
+        "w": 23,
+        "h": 15
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_closed",
+      "name": "Right Closed Smile Eye",
+      "nameZh": "右微笑闭眼",
+      "group": "face",
+      "zIndex": 33,
+      "pivot": [
+        342,
+        469.23
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/white-dragon/parts/eye_R_closed.png",
+      "bounds": {
+        "x": 279,
+        "y": 438,
+        "w": 99,
+        "h": 45
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_closed",
+      "name": "Left Closed Smile Eye",
+      "nameZh": "左微笑闭眼",
+      "group": "face",
+      "zIndex": 34,
+      "pivot": [
+        501.78,
+        445.32
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/white-dragon/parts/eye_L_closed.png",
+      "bounds": {
+        "x": 457,
+        "y": 419,
+        "w": 105,
+        "h": 37
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_cavity",
+      "name": "Mouth Cavity (Mask)",
+      "nameZh": "口腔蒙版",
+      "group": "face",
+      "zIndex": 35,
+      "pivot": [
+        423.63,
+        511.31
+      ],
+      "meshCols": 8,
+      "meshRows": 6,
+      "src": "./characters/white-dragon/parts/mouth_cavity.png",
+      "bounds": {
+        "x": 392,
+        "y": 492,
+        "w": 62,
+        "h": 42
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_tongue",
+      "name": "Mouth Tongue",
+      "nameZh": "粉嫩舌头",
+      "group": "face",
+      "zIndex": 36,
+      "pivot": [
+        423.63,
+        511.31
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/white-dragon/parts/mouth_tongue.png",
+      "bounds": {
+        "x": 399,
+        "y": 504,
+        "w": 52,
+        "h": 29
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "mouth_cavity"
+    },
+    {
+      "id": "mouth_teeth",
+      "name": "Upper Teeth",
+      "nameZh": "洁白上齿",
+      "group": "face",
+      "zIndex": 37,
+      "pivot": [
+        423.63,
+        511.31
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/white-dragon/parts/mouth_teeth.png",
+      "bounds": {
+        "x": 403,
+        "y": 494,
+        "w": 37,
+        "h": 10
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "mouth_cavity"
+    },
+    {
+      "id": "mouth_lip_open",
+      "name": "Open Mouth Lip Line",
+      "nameZh": "张口唇线",
+      "group": "face",
+      "zIndex": 38,
+      "pivot": [
+        423.63,
+        511.31
+      ],
+      "meshCols": 8,
+      "meshRows": 6,
+      "src": "./characters/white-dragon/parts/mouth_lip_open.png",
+      "bounds": {
+        "x": 392,
+        "y": 492,
+        "w": 62,
+        "h": 41
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_pout",
+      "name": "O/U Pout Mouth",
+      "nameZh": "嘟嘴 O/U 口型",
+      "group": "face",
+      "zIndex": 39,
+      "pivot": [
+        423.63,
+        511.31
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/white-dragon/parts/mouth_pout.png",
+      "bounds": {
+        "x": 409,
+        "y": 499,
+        "w": 30,
+        "h": 26
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_closed",
+      "name": "Closed Gentle Smile",
+      "nameZh": "闭口微笑",
+      "group": "face",
+      "zIndex": 40,
+      "pivot": [
+        423.63,
+        511.31
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/white-dragon/parts/mouth_closed.png",
+      "bounds": {
+        "x": 413,
+        "y": 511,
+        "w": 22,
+        "h": 10
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "brow_R",
+      "name": "Right Eyebrow",
+      "nameZh": "右眉",
+      "group": "face",
+      "zIndex": 41,
+      "pivot": [
+        342,
+        407.23
+      ],
+      "meshCols": 8,
+      "meshRows": 2,
+      "src": "./characters/white-dragon/parts/brow_R.png",
+      "bounds": {
+        "x": 306,
+        "y": 384,
+        "w": 45,
+        "h": 13
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "brow_L",
+      "name": "Left Eyebrow",
+      "nameZh": "左眉",
+      "group": "face",
+      "zIndex": 42,
+      "pivot": [
+        501.78,
+        383.32
+      ],
+      "meshCols": 8,
+      "meshRows": 2,
+      "src": "./characters/white-dragon/parts/brow_L.png",
+      "bounds": {
+        "x": 456,
+        "y": 364,
+        "w": 51,
+        "h": 12
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_side_R",
+      "name": "Right Side Hair",
+      "nameZh": "右蓬松侧发",
+      "group": "hair",
+      "zIndex": 43,
+      "pivot": [
+        312,
+        242
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/white-dragon/parts/hair_side_R.png",
+      "bounds": {
+        "x": 129,
+        "y": 218,
+        "w": 207,
+        "h": 530
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_side_L",
+      "name": "Left Side Hair",
+      "nameZh": "左蓬松侧发",
+      "group": "hair",
+      "zIndex": 44,
+      "pivot": [
+        518,
+        242
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/white-dragon/parts/hair_side_L.png",
+      "bounds": {
+        "x": 489,
+        "y": 218,
+        "w": 237,
+        "h": 540
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_bangs",
+      "name": "Front Bangs & Crown",
+      "nameZh": "前刘海与发冠",
+      "group": "hair",
+      "zIndex": 45,
+      "pivot": [
+        415,
+        195
+      ],
+      "meshCols": 14,
+      "meshRows": 12,
+      "src": "./characters/white-dragon/parts/hair_bangs.png",
+      "bounds": {
+        "x": 198,
+        "y": 154,
+        "w": 423,
+        "h": 414
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "ahoge",
+      "name": "Top Curved Ahoge",
+      "nameZh": "高弹呆毛",
+      "group": "hair",
+      "zIndex": 46,
+      "pivot": [
+        350,
+        186
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/white-dragon/parts/ahoge.png",
+      "bounds": {
+        "x": 334,
+        "y": 122,
+        "w": 115,
+        "h": 83
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "headdress_R",
+      "name": "Right Horn Gold Charm",
+      "nameZh": "右角金菱挂坠",
+      "group": "accessory",
+      "zIndex": 47,
+      "pivot": [
+        232,
+        244
+      ],
+      "meshCols": 6,
+      "meshRows": 8,
+      "src": "./characters/white-dragon/parts/headdress_R.png",
+      "bounds": {
+        "x": 183,
+        "y": 180,
+        "w": 108,
+        "h": 179
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "headdress_L",
+      "name": "Left Gold Hairpin & Knot",
+      "nameZh": "金叶弯钗与盘结",
+      "group": "accessory",
+      "zIndex": 48,
+      "pivot": [
+        560,
+        268
+      ],
+      "meshCols": 8,
+      "meshRows": 10,
+      "src": "./characters/white-dragon/parts/headdress_L.png",
+      "bounds": {
+        "x": 433,
+        "y": 83,
+        "w": 208,
+        "h": 265
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "ribbon_head_L",
+      "name": "Left Head Tassels",
+      "nameZh": "头侧垂坠流苏",
+      "group": "accessory",
+      "zIndex": 49,
+      "pivot": [
+        610,
+        344
+      ],
+      "meshCols": 6,
+      "meshRows": 10,
+      "src": "./characters/white-dragon/parts/ribbon_head_L.png",
+      "bounds": {
+        "x": 536,
+        "y": 338,
+        "w": 122,
+        "h": 198
+      },
+      "visible": true,
+      "opacity": 1
+    }
+  ]
+}

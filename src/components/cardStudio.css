@@ -1,0 +1,281 @@
+.card-guide {
+  margin: auto;
+  width: min(390px, 90vw);
+  max-height: 85dvh;
+  border: 0;
+  border-radius: 28px;
+  padding: 18px 24px 24px;
+  background: var(--md-sys-color-surface-container-lowest);
+  color: var(--md-sys-color-on-surface);
+  box-shadow: var(--hig-shadow-lg);
+  font-size: 15px;
+  line-height: 1.65;
+}
+.card-guide::backdrop {
+  background: rgb(5 16 38 / 44%);
+  backdrop-filter: blur(6px);
+}
+.card-guide header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 19px;
+}
+.card-guide p {
+  margin-top: 12px;
+  color: var(--md-sys-color-on-surface-variant);
+}
+.card-guide b {
+  color: var(--md-sys-color-primary);
+}
+.card-guide button,
+.card-guide-button {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+:is(.holo-studio, .sar-root) :is(button, input, select, a):focus-visible {
+  outline: 3px solid var(--md-sys-color-primary);
+  outline-offset: -3px;
+}
+:is(.holo-studio, .sar-root) button:active:not(:disabled) {
+  opacity: 0.76;
+}
+:is(.holo-studio, .sar-root) button:hover:not(:disabled) {
+  box-shadow: inset 0 0 0 100vmax color-mix(in srgb, var(--md-sys-color-primary) 9%, transparent);
+}
+@media (prefers-reduced-motion: reduce) {
+  :is(.holo-studio, .sar-root) * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+.holo-studio {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(350px, 30vw, 430px);
+  grid-template-rows: minmax(0, 1fr);
+  padding: 72px 16px 16px;
+  gap: 16px;
+  background: radial-gradient(ellipse at 40% 40%, var(--stage-radial-a), var(--stage-radial-b));
+  color: var(--md-sys-color-on-surface);
+}
+.holo-viewport {
+  container-type: size;
+  min-width: 0;
+  min-height: 0;
+}
+.holo-studio .holo-nav {
+  width: auto;
+  height: 44px;
+  min-width: 44px;
+
+  box-shadow: var(--hig-shadow-sm);
+}
+
+.holo-studio:not([data-preview]) .holo-nav[aria-pressed] {
+  right: calc(clamp(350px, 30vw, 430px) + 32px) !important;
+}
+.holo-dock {
+  align-self: center;
+  max-height: 100%;
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  border: 1px solid var(--hig-glass-border);
+  border-radius: 26px;
+  scrollbar-width: thin;
+  background: var(--hig-glass-bg);
+  backdrop-filter: blur(24px) saturate(180%);
+  box-shadow: var(--hig-shadow-md);
+}
+.holo-dock > * {
+  flex-shrink: 0;
+}
+.holo-dock header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.holo-dock h2 {
+  margin-right: auto;
+  font-size: 18px;
+  font-weight: 650;
+}
+.holo-dock button {
+  min-height: 44px;
+  min-width: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--md-sys-color-surface-container);
+  color: var(--md-sys-color-on-surface);
+  border-radius: 22px;
+  font-size: 13px;
+  line-height: 1.25;
+  height: auto;
+  padding: 6px;
+  cursor: pointer;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.holo-dock button .truncate {
+  white-space: normal;
+}
+.holo-dock > [role='group'] {
+  background: var(--md-sys-color-surface-container-high);
+  padding: 4px;
+}
+.holo-dock [role='group'] button {
+  background: transparent;
+}
+.holo-dock button:is([aria-pressed='true'], [aria-expanded='true']) {
+  color: var(--md-sys-color-on-primary-container);
+  background: var(--md-sys-color-primary-container);
+  font-weight: 650;
+  box-shadow: var(--hig-shadow-sm);
+}
+.holo-dock button.holo-export {
+  width: 100%;
+  grid-column: 1/-1;
+  background: var(--md-sys-color-primary);
+  color: var(--md-sys-color-on-primary);
+  font-weight: 600;
+  font-size: 15px;
+  min-height: 48px;
+}
+.holo-dock input[type='range'] {
+  min-width: 0;
+  width: 100%;
+  height: 44px;
+  accent-color: var(--md-sys-color-primary);
+}
+.holo-dock label,
+.holo-style span {
+  font-size: 13px;
+  color: var(--md-sys-color-on-surface-variant);
+}
+.holo-dock output {
+  font-size: 13px;
+  color: var(--md-sys-color-primary);
+}
+.holo-actions {
+  display: grid;
+  grid-template-columns: 1fr 44px 1fr;
+  gap: 8px;
+}
+.holo-options button {
+  width: 100%;
+}
+.holo-style {
+  display: grid;
+  gap: 14px;
+  border-top: 1px solid var(--hig-separator);
+  padding-top: 8px;
+}
+.holo-style p,
+.holo-dock > div:last-child {
+  color: var(--md-sys-color-on-surface-variant);
+  font-size: 12px;
+}
+.holo-style button span {
+  color: inherit;
+}
+@media (max-width: 1023px) {
+  .holo-studio {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr) 42dvh;
+    gap: 4px;
+    padding: max(60px, calc(48px + env(safe-area-inset-top))) max(8px, env(safe-area-inset-right))
+      max(8px, env(safe-area-inset-bottom)) max(8px, env(safe-area-inset-left));
+  }
+  .holo-studio:not([data-preview]) .holo-nav[aria-pressed] {
+    right: max(12px, env(safe-area-inset-right)) !important;
+  }
+  .holo-dock {
+    align-self: stretch;
+    gap: 8px;
+    padding: 10px 14px;
+  }
+  .holo-dock header {
+    position: absolute;
+    top: max(12px, env(safe-area-inset-top));
+    right: max(64px, calc(52px + env(safe-area-inset-right)));
+  }
+  .holo-dock h2 {
+    display: none;
+  }
+  .holo-dock {
+    position: static;
+    backdrop-filter: none;
+    background: var(--hig-glass-elevated);
+  }
+}
+@media (max-width: 1023px) and (orientation: landscape) {
+  .holo-studio {
+    grid-template-columns: minmax(0, 1fr) min(48vw, 390px);
+    grid-template-rows: minmax(0, 1fr);
+  }
+}
+.holo-studio[data-preview] {
+  grid-template: 1fr/1fr;
+  padding: 0;
+}
+.holo-dock {
+  scroll-padding-top: 12px;
+  touch-action: pan-y;
+}
+.holo-studio {
+  cursor: default;
+}
+.holo-dock header {
+  z-index: 1;
+}
+.holo-dock .holo-actions button {
+  scroll-margin-top: 4px;
+}
+.holo-dock input[type='range'] {
+  touch-action: pan-y;
+}
+@media (max-width: 1023px) {
+  .holo-dock > div:last-child span {
+    white-space: normal;
+    text-align: center;
+  }
+  .holo-studio .holo-return {
+    left: max(12px, env(safe-area-inset-left)) !important;
+  }
+}
+
+.holo-error {
+  position: absolute;
+  inset: 50% auto auto 50%;
+  transform: translate(-50%, -50%);
+  z-index: 5;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  width: min(90%, 360px);
+  padding: 20px;
+  border-radius: 24px;
+}
+.holo-error button {
+  min-height: 44px;
+  padding-inline: 16px;
+  border-radius: 24px;
+  background: var(--md-sys-color-primary-container);
+  color: var(--md-sys-color-on-primary-container);
+}
+.holo-dock button:disabled { opacity: .52; cursor: wait; }
+@media (max-width: 1023px) {
+  .holo-dock header button { min-width: 44px; height: 44px; }
+  .holo-return { max-width: calc(100vw - 176px); }
+}

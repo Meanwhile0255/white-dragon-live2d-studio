@@ -1,0 +1,388 @@
+[
+  {
+    "id": "yoloester114",
+    "platform": "x",
+    "cover": "yoloester114.jpg",
+    "coverRatio": 1.83767,
+    "href": "https://x.com/YoloEster114/status/2130903344223048012",
+    "author": "@YoloEster114",
+    "date": "2026-12-10",
+    "title": {
+      "zh-CN": "唐奶蛙",
+      "zh-TW": "唐奶蛙",
+      "en": "Tang Naiwa",
+      "ja": "唐奶蛙",
+      "ko": "탕나이와"
+    }
+  },
+  {
+    "id": "zhu12588768",
+    "platform": "x",
+    "cover": "zhu12588768.jpg",
+    "coverRatio": 1.08519,
+    "href": "https://x.com/zhu12588768/status/2130926710745079858",
+    "author": "@zhu12588768",
+    "date": "2026-12-10",
+    "title": {
+      "zh-CN": "一张设定图",
+      "zh-TW": "一張設定圖",
+      "en": "One-sheet rig",
+      "ja": "一枚絵リグ",
+      "ko": "한 장 리그"
+    }
+  },
+  {
+    "id": "bei351009016",
+    "platform": "x",
+    "cover": "bei351009016.jpg",
+    "href": "https://x.com/bei351009016/status/2130868098966380893",
+    "author": "@bei351009016",
+    "date": "2026-12-10",
+    "title": {
+      "zh-CN": "本地 Qwen",
+      "zh-TW": "本地 Qwen",
+      "en": "Local Qwen",
+      "ja": "ローカル Qwen",
+      "ko": "로컬 Qwen"
+    }
+  },
+  {
+    "id": "bv1gnczzsenb",
+    "platform": "bilibili",
+    "cover": "bv1gnczzsenb.jpg",
+    "href": "https://www.bilibili.com/video/BV1GNCzzsEnb/",
+    "author": "叫她小仙女以冬",
+    "date": "2026-12-10",
+    "title": {
+      "zh-CN": "制作过程",
+      "zh-TW": "製作過程",
+      "en": "Walkthrough",
+      "ja": "制作過程",
+      "ko": "제작 과정"
+    }
+  },
+  {
+    "id": "bv19ucezeecp",
+    "platform": "bilibili",
+    "cover": "bv19ucezeecp.jpg",
+    "href": "https://www.bilibili.com/video/BV19UCEzeEcp/",
+    "author": "银河系第三旋臂交通委",
+    "date": "2026-12-10",
+    "title": {
+      "zh-CN": "直出大肥鱼",
+      "zh-TW": "直出大肥魚",
+      "en": "Dafeiyu rig",
+      "ja": "大肥魚",
+      "ko": "다페이위"
+    }
+  },
+  {
+    "id": "bv1jechzqejp",
+    "platform": "bilibili",
+    "cover": "bv1jechzqejp.jpg",
+    "href": "https://www.bilibili.com/video/BV1JECHzQEjp/",
+    "author": "Viderkiher1124",
+    "date": "2026-12-11",
+    "title": {
+      "zh-CN": "双子座",
+      "zh-TW": "雙子座",
+      "en": "Gemini",
+      "ja": "ふたご座",
+      "ko": "쌍둥이자리"
+    }
+  },
+  {
+    "id": "molinzzj-sunconure",
+    "platform": "github",
+    "cover": "molinzzj-sunconure.jpg",
+    "coverRatio": 1.93159,
+    "href": "https://github.com/Molinzzj/langcore-live2d-studio",
+    "author": "@Molinzzj",
+    "date": "2026-12-10",
+    "title": {
+      "zh-CN": "小太阳 2K",
+      "zh-TW": "小太陽 2K",
+      "en": "Sun Conure 2K",
+      "ja": "サンコニュア 2K",
+      "ko": "썬코뉴어 2K"
+    }
+  },
+  {
+    "id": "bv193cpzleaz",
+    "platform": "bilibili",
+    "cover": "bv193cpzleaz.jpg",
+    "href": "https://www.bilibili.com/video/BV193CpzLEaZ/",
+    "author": "刀鸽",
+    "date": "2026-12-11",
+    "title": {
+      "zh-CN": "诗音 Sion",
+      "zh-TW": "詩音 Sion",
+      "en": "Sion (42-part)",
+      "ja": "詩音 Sion",
+      "ko": "시온 Sion"
+    }
+  },
+  {
+    "id": "bv1z7chzpee9",
+    "platform": "bilibili",
+    "cover": "bv1z7chzpee9.jpg",
+    "href": "https://www.bilibili.com/video/BV1z7CHzpEe9/",
+    "author": "梦凛Estrella",
+    "date": "2026-12-11",
+    "title": {
+      "zh-CN": "星月魔女",
+      "zh-TW": "星月魔女",
+      "en": "Starlight Witch",
+      "ja": "星月魔女",
+      "ko": "별달 마녀"
+    }
+  },
+  {
+    "id": "bv1hmcjzdeyg",
+    "platform": "bilibili",
+    "cover": "bv1hmcjzdeyg.jpg",
+    "href": "https://www.bilibili.com/video/BV1HMCJzDEyG/",
+    "author": "奶茶味的香草",
+    "date": "2026-12-10",
+    "title": {
+      "zh-CN": "大肥鱼 WebGL2",
+      "zh-TW": "大肥魚 WebGL2",
+      "en": "Dafeiyu WebGL2",
+      "ja": "大肥魚 WebGL2",
+      "ko": "다페이위 WebGL2"
+    }
+  },
+  {
+    "id": "rascal8023",
+    "platform": "x",
+    "cover": "rascal8023.jpg",
+    "href": "https://x.com/rascal8023/status/2131203467033403740",
+    "author": "@rascal8023",
+    "date": "2026-12-11",
+    "title": {
+      "zh-CN": "清原星罗 360°",
+      "zh-TW": "清原星羅 360°",
+      "en": "Seira 360° Rig",
+      "ja": "清原星羅 360°",
+      "ko": "세이라 360°"
+    }
+  },
+  {
+    "id": "yukidaruma05329",
+    "platform": "x",
+    "cover": "yukidaruma05329.jpg",
+    "coverRatio": 0.46,
+    "href": "https://x.com/yukidaruma05329/status/2131211812389757137",
+    "author": "@yukidaruma05329",
+    "date": "2026-12-11",
+    "title": {
+      "zh-CN": "龙角修女（移动端）",
+      "zh-TW": "龍角修女（行動版）",
+      "en": "Dragon Horn Mobile",
+      "ja": "龍角シスター",
+      "ko": "용뿔 수녀"
+    }
+  },
+  {
+    "id": "bv1jjcwzfeqj",
+    "platform": "bilibili",
+    "cover": "bv1jjcwzfeqj.jpg",
+    "href": "https://www.bilibili.com/video/BV1JJCWzfEQj/",
+    "author": "一只星立",
+    "date": "2026-12-11",
+    "title": {
+      "zh-CN": "手绘精修 OC",
+      "zh-TW": "手繪精修 OC",
+      "en": "Hand-Retouched OC",
+      "ja": "手描き仕上げ OC",
+      "ko": "손그림 보정 OC"
+    }
+  },
+  {
+    "id": "xiaocaomiao",
+    "platform": "github",
+    "cover": "xiaocaomiao.png",
+    "coverRatio": 1.6,
+    "href": "https://github.com/cyxc1124/xiaocaomiao-live2d",
+    "author": "@cyxc1124",
+    "date": "2026-12-12",
+    "title": {
+      "zh-CN": "小草喵",
+      "zh-TW": "小草喵",
+      "en": "Xiaocaomiao",
+      "ja": "小草喵",
+      "ko": "샤오차오먀오"
+    }
+  },
+  {
+    "id": "chifunghui",
+    "platform": "x",
+    "cover": "chifunghui.png",
+    "coverRatio": 1.474,
+    "href": "https://x.com/ChifungHui/status/2131584288466587936",
+    "author": "@ChifungHui",
+    "date": "2026-12-12",
+    "title": {
+      "zh-CN": "Zankou",
+      "zh-TW": "Zankou",
+      "en": "Zankou",
+      "ja": "Zankou",
+      "ko": "Zankou"
+    }
+  },
+  {
+    "id": "bv1fdyczpehb",
+    "platform": "bilibili",
+    "cover": "bv1fdyczpehb.jpg",
+    "href": "https://www.bilibili.com/video/BV1FDyczPEhb/",
+    "author": "YOUTH_TH",
+    "date": "2026-12-12",
+    "title": {
+      "zh-CN": "吸血鬼小姐 Seria · 87 层",
+      "zh-TW": "吸血鬼小姐 Seria · 87 層",
+      "en": "Seria the Vampire · 87 Layers",
+      "ja": "吸血鬼セリア・87レイヤー",
+      "ko": "뱀파이어 세리아 · 87개 레이어"
+    }
+  },
+  {
+    "id": "bv1zdyczfet5",
+    "platform": "bilibili",
+    "cover": "bv1zdyczfet5.jpg",
+    "href": "https://www.bilibili.com/video/BV1ZdyczfET5/",
+    "author": "Kamishiroアリス",
+    "date": "2026-12-12",
+    "title": {
+      "zh-CN": "斩魔大圣 · 艾尔・阿吉芙",
+      "zh-TW": "斬魔大聖 · 艾爾・阿吉芙",
+      "en": "Demonbane · Al Azif",
+      "ja": "斬魔大聖デモンベイン・アル・アジフ",
+      "ko": "참마대성 데몬베인 · 알 아지프"
+    }
+  },
+  {
+    "id": "bv1n8ywzieyn",
+    "platform": "bilibili",
+    "cover": "bv1n8ywzieyn.jpg",
+    "href": "https://www.bilibili.com/video/BV1n8ywziEYN/",
+    "author": "冥花Lotus",
+    "date": "2026-12-12",
+    "title": {
+      "zh-CN": "艾比希斯 · 三形态切换",
+      "zh-TW": "艾比希斯 · 三形態切換",
+      "en": "Three-Form Live2D Showcase",
+      "ja": "Live2D・3形態切り替え",
+      "ko": "Live2D 세 가지 형태 전환"
+    }
+  },
+  {
+    "id": "bv1nzcxzrex7",
+    "platform": "bilibili",
+    "cover": "bv1nzcxzrex7.jpg",
+    "href": "https://www.bilibili.com/video/BV1NZCxzrEx7/",
+    "author": "狸猫戴礼帽",
+    "date": "2026-12-11",
+    "title": {
+      "zh-CN": "米基哈基米 · Gemini 网页版",
+      "zh-TW": "米基哈基米 · Gemini 網頁版",
+      "en": "Miki Hakimi · Gemini Web",
+      "ja": "ミキハキミ・Gemini ウェブ版",
+      "ko": "미키 하키미 · Gemini 웹"
+    }
+  },
+  {
+    "id": "liuzi226308-ai",
+    "platform": "github",
+    "cover": "liuzi226308-ai.jpg",
+    "coverRatio": 2.795,
+    "href": "https://github.com/liuzi226308-ai/langcore-live2d-workshop-pack",
+    "author": "@liuzi226308-ai",
+    "date": "2026-12-12",
+    "title": {
+      "zh-CN": "四角色精选包",
+      "zh-TW": "四角色精選包",
+      "en": "4-Character Pack",
+      "ja": "4キャラクターパック",
+      "ko": "4캐릭터 팩"
+    }
+  },
+  {
+    "id": "zhuiyingzi-saki",
+    "platform": "github",
+    "cover": "layer-study-48.svg",
+    "href": "https://github.com/zhuiyingzi/saki-Live2d",
+    "author": "@zhuiyingzi",
+    "date": "2026-12-12",
+    "title": {
+      "zh-CN": "绫濑沙季 · 48 层拆件记录",
+      "zh-TW": "綾瀨沙季 · 48 層拆件紀錄",
+      "en": "Saki Ayase · 48-layer study",
+      "ja": "綾瀬沙季・48レイヤーの制作記録",
+      "ko": "아야세 사키 · 48개 레이어 제작기"
+    }
+  },
+  {
+    "id": "marisa1130-elysia",
+    "platform": "bilibili",
+    "cover": "marisa1130-elysia.jpg",
+    "coverRatio": 1.6,
+    "href": "https://t.bilibili.com/1280860815074787381",
+    "author": "marisa1130",
+    "date": "2026-12-12",
+    "title": {
+      "zh-CN": "爱莉希雅 · 42 层",
+      "zh-TW": "愛莉希雅 · 42 層",
+      "en": "Elysia · 42 Layers",
+      "ja": "エリシア · 42レイヤー",
+      "ko": "엘리시아 · 레이어 42개"
+    }
+  },
+  {
+    "id": "sutiessss-whale",
+    "platform": "x",
+    "cover": "sutiessss-whale.jpg",
+    "coverRatio": 1,
+    "href": "https://x.com/SUTIESSSS/status/2131750677089300694",
+    "author": "@SUTIESSSS",
+    "date": "2026-12-12",
+    "title": {
+      "zh-CN": "小鲸鱼 · 50 个部件",
+      "zh-TW": "小鯨魚 · 50 個部件",
+      "en": "Little Whale · 50 Parts",
+      "ja": "子クジラ · 50パーツ",
+      "ko": "아기 고래 · 파츠 50개"
+    }
+  },
+  {
+    "id": "bv1rwyaz8ers",
+    "platform": "bilibili",
+    "cover": "saki-beach.jpg",
+    "coverRatio": 1.77778,
+    "href": "https://www.bilibili.com/video/BV1RWyAz8ERs/",
+    "author": "小坠的小龙娘",
+    "date": "2026-12-12",
+    "title": {
+      "zh-CN": "绫濑沙季 · 盛夏海滩演示",
+      "zh-TW": "綾瀨沙季 · 盛夏海灘展示",
+      "en": "Saki Ayase · Summer beach demo",
+      "ja": "綾瀬沙季・真夏のビーチ実演",
+      "ko": "아야세 사키 · 한여름 해변 시연"
+    }
+  },
+  {
+    "id": "kana2581-kisaki",
+    "platform": "github",
+    "cover": "kana2581-kisaki.jpg",
+    "coverRatio": 1.6,
+    "href": "https://github.com/Kana2581/kisaki-uniform-live2d",
+    "author": "@Kana2581",
+    "date": "2026-12-13",
+    "title": {
+      "zh-CN": "Kisaki · 制服（33 层）",
+      "zh-TW": "Kisaki · 制服（33 層）",
+      "en": "Kisaki · School uniform (33 layers)",
+      "ja": "キサキ・制服（33レイヤー）",
+      "ko": "키사키 · 교복 (33개 레이어)"
+    }
+  }
+]

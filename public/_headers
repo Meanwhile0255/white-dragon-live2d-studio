@@ -1,0 +1,17 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: camera=(self), microphone=(self), gyroscope=(self), accelerometer=(self), geolocation=()
+
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/downloads/langcore-source.zip
+  Content-Type: application/zip
+  Content-Disposition: attachment; filename="langcore-source.zip"
+  Cache-Control: public, max-age=0, must-revalidate
+
+/downloads/README.txt
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=0, must-revalidate

@@ -1,0 +1,41 @@
+{
+  "name": "white-dragon-live2d-studio",
+  "private": true,
+  "version": "1.0.0",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --config config/vite.config.ts",
+    "build": "tsc --noEmit && vite build --config config/vite.config.ts",
+    "rig:build": "node scripts/build-white-dragon-rig.mjs",
+    "check:packs": "node scripts/check-character-decoupling.mjs",
+    "preview": "vite preview --config config/vite.config.ts",
+    "deploy": "wrangler deploy --config config/wrangler.jsonc"
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "^0.10.22-rc.20250304",
+    "lucide-react": "^0.577.0",
+    "mediabunny": "^1.47.0",
+    "pinyin-pro": "^3.29.5",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "optionalDependencies": {
+    "electron": "^35.1.5",
+    "koffi": "^2.10.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.7",
+    "@types/node": "^22.15.3",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@types/ws": "^8.18.1",
+    "@vitejs/plugin-react": "^4.5.0",
+    "fflate": "0.8.2",
+    "pngjs": "^7.0.0",
+    "tailwindcss": "^4.1.7",
+    "typescript": "~5.9.3",
+    "vite": "^6.3.5",
+    "ws": "^8.18.1"
+  }
+}

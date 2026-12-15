@@ -1,0 +1,19 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+coverage/
+exports/
+.wrangler/
+.env
+.env.*
+*.local
+
+# Auto-copied MediaPipe WASM runtime (restored from node_modules by vite.config.ts)
+public/mediapipe/wasm/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
